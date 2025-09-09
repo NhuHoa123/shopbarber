@@ -97,4 +97,6 @@ temp/
 *.sw?
 
 # OS generated files
-Thumbs.db
+Thumbs.db.MGXEnv.json
+.MGXTools/
+*.env
